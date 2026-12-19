@@ -1,3 +1,9 @@
 import Executable;
 
-let package: Package = .{ .deploy = .{ .products = ["timecode"] } };
+let package: Package = .{
+    .deploy = .{ .products = ["timecode"] },
+    .distribute = .{
+        .products = ["timecode"],
+        .summary = "Read LTC timecode from an audio track and write it into a MOV, without re-encoding",
+    },
+};
