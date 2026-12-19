@@ -1,10 +1,10 @@
 {
-  "originHash" : "bb6dfabbf5fa03ba2ae0084a3d47d12084bac22ff019f08888f2f3daadc9cb25",
+  "originHash" : "8e43d316f2080a2618d223621627e3bc551ab0ceb356587a06ae5059835a7033",
   "pins" : [
     {
       "identity" : "ansi",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/swift-lco/ANSI",
+      "location" : "https://github.com/leviouwendijk/ANSI",
       "state" : {
         "branch" : "master",
         "revision" : "073d9ca7870b688a312608acf14eae6ba052c0d6"
@@ -22,7 +22,7 @@
     {
       "identity" : "atomos",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/swift-lco/Atomos.git",
+      "location" : "https://github.com/leviouwendijk/Atomos.git",
       "state" : {
         "branch" : "master",
         "revision" : "5ffdb160c4913e02214020eb75ac620900cf2914"
@@ -31,7 +31,7 @@
     {
       "identity" : "clipboard",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/swift-lco/Clipboard",
+      "location" : "https://github.com/leviouwendijk/Clipboard",
       "state" : {
         "branch" : "master",
         "revision" : "01f5f9aa53fe3dd2cb3e227117e4a850e4be05c6"
@@ -40,7 +40,7 @@
     {
       "identity" : "difference",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/swift-lco/Difference",
+      "location" : "https://github.com/leviouwendijk/Difference",
       "state" : {
         "branch" : "master",
         "revision" : "ad07eb01d829b868cc6349503f40fa38148b52fd"
@@ -49,7 +49,7 @@
     {
       "identity" : "dsl",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/swift-dsl/DSL",
+      "location" : "https://github.com/leviouwendijk/DSL",
       "state" : {
         "branch" : "master",
         "revision" : "30ec6798f883b91f697d060bb001e0e4f7a09225"
@@ -58,7 +58,7 @@
     {
       "identity" : "excerpt",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/swift-lco/Excerpt.git",
+      "location" : "https://github.com/leviouwendijk/Excerpt.git",
       "state" : {
         "branch" : "master",
         "revision" : "9369604e8cfe761588003c61ed849462ca8fb14e"
@@ -67,7 +67,7 @@
     {
       "identity" : "filetypes",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/swift-lco/FileTypes.git",
+      "location" : "https://github.com/leviouwendijk/FileTypes.git",
       "state" : {
         "branch" : "master",
         "revision" : "f0c1d8bf5beda0de51c9e95b687fbdec9e4ce7b0"
@@ -76,7 +76,7 @@
     {
       "identity" : "io",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/swift-lco/IO.git",
+      "location" : "https://github.com/leviouwendijk/IO.git",
       "state" : {
         "branch" : "master",
         "revision" : "5e88720439dc8f782034b6f9f8374c61ef1707f0"
@@ -94,7 +94,7 @@
     {
       "identity" : "methods",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/swift-lco/Methods.git",
+      "location" : "https://github.com/leviouwendijk/Methods.git",
       "state" : {
         "branch" : "master",
         "revision" : "62656c2e32b7889df68415464b67b440f7e7e464"
@@ -103,7 +103,7 @@
     {
       "identity" : "parsing",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/swift-langs/Parsing.git",
+      "location" : "https://github.com/leviouwendijk/Parsing.git",
       "state" : {
         "branch" : "master",
         "revision" : "e08c491045a72bdde184cfd826dc2af0fcbe7f30"
@@ -112,7 +112,7 @@
     {
       "identity" : "path",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/swift-lco/Path.git",
+      "location" : "https://github.com/leviouwendijk/Path.git",
       "state" : {
         "branch" : "master",
         "revision" : "762e58c3e4e4bb4ba750b6f9e4c6d05f76ef622e"
@@ -121,7 +121,7 @@
     {
       "identity" : "position",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/swift-lco/Position.git",
+      "location" : "https://github.com/leviouwendijk/Position.git",
       "state" : {
         "branch" : "master",
         "revision" : "f4b2a54d00898e52111ac452b851cb00cf9538aa"
@@ -130,7 +130,7 @@
     {
       "identity" : "primitives",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/swift-lco/Primitives.git",
+      "location" : "https://github.com/leviouwendijk/Primitives.git",
       "state" : {
         "branch" : "master",
         "revision" : "7f1da40806dd20e07be0635bf7a2bff461e54b2a"
@@ -139,25 +139,16 @@
     {
       "identity" : "protocolcomponents",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/swift-webc/ProtocolComponents.git",
+      "location" : "https://github.com/leviouwendijk/ProtocolComponents.git",
       "state" : {
         "branch" : "master",
         "revision" : "866ef7b22350aac41f455c5b2188f95f411a4507"
       }
     },
     {
-      "identity" : "readers",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/swift-lco/Readers.git",
-      "state" : {
-        "branch" : "master",
-        "revision" : "e9b967413538320ef2cae3bcecfc2edc6f11933b"
-      }
-    },
-    {
       "identity" : "schema",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/swift-lco/Schema.git",
+      "location" : "https://github.com/leviouwendijk/Schema.git",
       "state" : {
         "branch" : "master",
         "revision" : "6b8f45a73ab92ce083c4848bb520db6d99866a06"
@@ -166,7 +157,7 @@
     {
       "identity" : "strings",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/swift-lco/Strings",
+      "location" : "https://github.com/leviouwendijk/Strings",
       "state" : {
         "branch" : "master",
         "revision" : "86a939d7bbb3e25808f88fbcedcee4069a5a5ae1"
@@ -184,7 +175,7 @@
     {
       "identity" : "testflows",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/swift-tooling/TestFlows.git",
+      "location" : "https://github.com/leviouwendijk/TestFlows.git",
       "state" : {
         "branch" : "master",
         "revision" : "be40ad2a6a45d56b0065cdf7754b9709ef960b09"
@@ -193,19 +184,10 @@
     {
       "identity" : "testing",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/swift-tooling/Testing.git",
+      "location" : "https://github.com/leviouwendijk/Testing.git",
       "state" : {
         "branch" : "master",
         "revision" : "105eecb68c3db99119dff3afeb846b7923abbc85"
-      }
-    },
-    {
-      "identity" : "writers",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/swift-lco/Writers.git",
-      "state" : {
-        "branch" : "master",
-        "revision" : "6f6763426fb50cbd60c8058767973c6f4136d04c"
       }
     }
   ],
