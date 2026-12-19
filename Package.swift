@@ -93,6 +93,16 @@ let package = Package(
                     name: "Terminal",
                     package: "Terminal"
                 ),
+            ],
+            // The distributed binary carries libltc: Homebrew's static archive, and the
+            // now-unused libltc.dylib dropped from the load commands, so a Mac without
+            // Homebrew's libltc runs it (sbm publish refuses non-system libraries). Only the
+            // executable target: libraries keep the system-library link for their consumers.
+            linkerSettings: [
+                .unsafeFlags([
+                    "/opt/homebrew/opt/libltc/lib/libltc.a",
+                    "-Xlinker", "-dead_strip_dylibs",
+                ]),
             ]
         ),
     ],
