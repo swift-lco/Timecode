@@ -6,8 +6,8 @@ import Timecode
 import Writers
 
 extension TimecodeFlowSuite {
-    static var ltcFlow: TestFlow {
-        TestFlow(
+    static var ltcFlow: Test {
+        Test(
             "timecode-ltc",
             tags: [
                 "ltc",

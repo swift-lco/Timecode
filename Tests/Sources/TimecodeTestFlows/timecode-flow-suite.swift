@@ -1,9 +1,7 @@
 import TestFlows
 
-enum TimecodeFlowSuite: TestFlowRegistry {
-    static let title = "Timecode"
-
-    static let flows: [TestFlow] = [
+enum TimecodeFlowSuite {
+    static let suite = TestSuite("timecode", title: "Timecode", tests: [
         ltcFlow,
-    ]
+    ])
 }
